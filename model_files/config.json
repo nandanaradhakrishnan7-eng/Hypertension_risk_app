@@ -1,0 +1,35 @@
+{
+  "threshold": 0.63,
+  "feature_columns": [
+    "v012",
+    "v025",
+    "v133",
+    "v190",
+    "bmi",
+    "wh_ratio",
+    "s728a",
+    "s728c",
+    "s728d",
+    "s728e",
+    "v201",
+    "v213",
+    "tobacco_user",
+    "alcohol_user",
+    "sh31",
+    "sh71",
+    "sh52",
+    "pm10",
+    "pm25",
+    "no2",
+    "so2",
+    "composite_aqi"
+  ],
+  "medians": {
+    "wh_ratio": 0.8652263374485596,
+    "bmi": 21.799957506213907,
+    "v133": 9.0,
+    "v201": 2.0,
+    "pm10": 93.0,
+    "pm25": 43.0
+  }
+}
